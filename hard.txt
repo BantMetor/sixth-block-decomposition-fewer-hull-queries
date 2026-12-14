@@ -1,0 +1,3 @@
+Limit cases passed
+epochs=10243 tickets=12200000 range=0 anchor=4940000 fallback=7260000 pull=186825 reuse=4011985
+hard: {'fast': 0.3953, 'eager': 0.3566}

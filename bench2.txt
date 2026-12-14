@@ -1,0 +1,7 @@
+random       fast=0.5694s eager=1.7490s ratio=3.07x epochs=95606 tickets=3977474 range=921525 anchor=3054886 fallback=1063 pull=70238 reuse=163872
+negative     fast=0.4247s eager=1.6688s ratio=3.93x epochs=95607 tickets=3969111 range=0 anchor=3969111 fallback=0 pull=0 reuse=0
+alternating  fast=0.5279s eager=1.4470s ratio=2.74x epochs=95642 tickets=3970485 range=509394 anchor=3410869 fallback=50222 pull=262698 reuse=1584352
+islands      fast=0.4066s eager=1.3929s ratio=3.43x epochs=95607 tickets=3969111 range=0 anchor=3969111 fallback=0 pull=0 reuse=0
+monotone     fast=0.3688s eager=1.8155s ratio=4.92x epochs=95642 tickets=3970485 range=24607 anchor=3945878 fallback=0 pull=0 reuse=0
+wide         fast=0.5041s eager=1.0764s ratio=2.14x epochs=87922 tickets=10835439 range=7685876 anchor=3020890 fallback=128673 pull=57377 reuse=155823
+local        fast=0.1507s eager=0.1589s ratio=1.05x epochs=1 tickets=0 range=0 anchor=0 fallback=0 pull=0 reuse=0

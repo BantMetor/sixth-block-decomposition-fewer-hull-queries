@@ -1,0 +1,10 @@
+*.exe
+*.zip
+*.o
+__pycache__/
+*.pyc
+/fast
+/eager
+/stat
+/tiny
+/fail.in
